@@ -1,0 +1,17 @@
+# YOLOv11 Object Detection System Requirements
+# Core dependencies for object detection
+
+# Computer Vision
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+
+# Data Processing
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Configuration
+PyYAML>=6.0 
