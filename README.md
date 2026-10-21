@@ -4,7 +4,7 @@ A comprehensive object detection system using YOLOv11 with advanced accuracy imp
 
 ## 🌟 Features
 
-### Object Detection
+### Object Detection in Real time
 
 - **Real-time detection** using webcam
 - **Image and video processing** with bounding boxes
